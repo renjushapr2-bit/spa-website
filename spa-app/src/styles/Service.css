@@ -1,0 +1,138 @@
+ /* 🌿 SERVICES SECTION */
+.services-section {
+  padding: 50px 50px;
+  background: #f5eee8;
+}
+
+/* 🌿 HEADER */
+.services-header {
+  margin-bottom: 50px;
+}
+
+.services-tag {
+  color: #97506c;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.services-title {
+  font-size: 2.5rem;
+  color: #5e0c38;
+  font-weight: 500;
+}
+
+/* 🌿 GRID */
+.services-grid {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* 🌿 CARD */
+.service-card {
+  position: relative;
+  width: 400px;
+  border-radius: 12px;
+  overflow: visible;
+  height: 230px;
+  margin-bottom: 50px;
+}
+
+/* IMAGE */
+.service-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.service-card:hover .service-content {
+  transform: translateX(-50%) translateY(-5px);
+  transition: 0.3s;
+}
+
+/* FLOATING BOX */
+.service-content {
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* TITLE */
+.service-content h3 {
+  font-size: 1.3rem;
+  color: #5a3e4d;
+  margin-bottom: 10px;
+}
+
+/* TIME */
+.service-content p {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+.btn-book {
+  background: #6d4c5b;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-book:hover {
+  background:white;
+  color: #6d4c5b;
+  border: 2px solid #6d4c5b;
+
+}
+
+/* 🌿 RESPONSIVE */
+@media (max-width: 768px) {
+  .services-section {
+    padding: 40px 20px;
+  }
+
+  .service-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .service-content {
+    bottom: -30px;
+  }
+}
+
+/* 🌿 VIEW ALL WRAPPER */
+.view-all-wrapper {
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* 🌿 BUTTON */
+.btn-view-all {
+  background: transparent;
+  color: #6d4c5b;
+  border: 2px solid #6d4c5b;
+  padding: 10px 28px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.btn-view-all:hover {
+  background: #6d4c5b;
+  color: #fff;
+}

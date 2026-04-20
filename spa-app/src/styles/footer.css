@@ -1,0 +1,104 @@
+/* 🌿 FOOTER */
+.footer {
+  background: #320117;
+  color: #fff;
+  padding: 60px 80px 20px;
+}
+
+/* LOGO */
+.footer-top {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.footer-logo {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.spa-icon {
+  margin-right: 10px;
+  color: #e6b8c2;
+}
+
+/* GRID */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+/* COLUMN */
+.footer-col h4 {
+  margin-bottom: 15px;
+  color: #f3d6de;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #ddd;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.footer-col ul li:hover {
+  color: #fff;
+  transform: translateX(5px);
+}
+
+/* SOCIAL */
+.social {
+  margin-top: 20px;
+}
+
+.social p {
+  margin-bottom: 10px;
+}
+
+.icons {
+  display: flex;
+  gap: 15px;
+  font-size: 1.2rem;
+}
+
+.icons svg {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icons svg:hover {
+  color: #e6b8c2;
+  transform: scale(1.2);
+}
+
+/* BOTTOM */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.85rem;
+  color: #bbb;
+}
+
+/* 🌿 RESPONSIVE */
+@media (max-width: 900px) {
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

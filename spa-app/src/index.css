@@ -1,0 +1,8 @@
+.nav-link {
+  display: inline-block;
+}
+
+.nav-link:hover {
+  color: #00d4ff;
+  transform: scale(1.1);
+}

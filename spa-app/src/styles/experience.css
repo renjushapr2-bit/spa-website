@@ -1,0 +1,80 @@
+/* 🌿 EXPERIENCE SECTION */
+.experience-section {
+  background: #f9f1f4;
+  padding: 40px 0;
+}
+
+/* TITLE */
+.experience-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #690436;
+  font-weight: 500;
+}
+
+/* GRID */
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+
+/* CARD */
+.experience-card {
+  position: relative;
+  height: 220px;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+/* DARK OVERLAY */
+.experience-card .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(88, 65, 74, 0.6); /* purple/brown tint */
+}
+
+/* CONTENT */
+.experience-content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ICON */
+.experience-content .icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.experience-content p {
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* HOVER EFFECT */
+.experience-card:hover .overlay {
+  background: rgba(88, 65, 74, 0.75);
+}
+
+/* 🌿 RESPONSIVE */
+@media (max-width: 992px) {
+  .experience-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .experience-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,72 @@
+/* 🌹 TITLE */
+.contact-title {
+  color: #b03060;
+  font-weight: bold;
+}
+
+/* 🌹 CARD */
+.contact-card {
+  border: 1px solid #f1c6d0;
+  border-radius: 12px;
+  transition: 0.3s;
+  background: #fff;
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+  border-color: #e75480;
+  box-shadow: 0 10px 25px rgba(231, 84, 128, 0.2);
+}
+
+/* 🌹 ICON */
+.contact-icon {
+  font-size: 30px;
+  color: #e75480;
+  margin-bottom: 10px;
+}
+
+/* 🌹 FORM */
+.contact-form {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e75480;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* 🌹 INPUT */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d5d1d1db;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* focus effect */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #e75480;
+  box-shadow: 0 0 5px rgba(231, 84, 128, 0.3);
+}
+
+/* 🌹 BUTTON */
+.btn-rose {
+  width: 100%;
+  background-color: white;
+  color:black;
+  border: 2px solid transparent;
+  border-color: #900654;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+/* click (this is what you asked 🔥) */
+.btn-rose:active {
+  border: 2px solid #fff;
+  transform: scale(0.97);
+}
